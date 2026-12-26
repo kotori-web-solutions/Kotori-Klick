@@ -1,0 +1,11 @@
+data/
+releases/
+runtime/
+.packaging/
+*.zip
+apache/data/
+apache/config.local.php
+.private/
+dist/
+node_modules/
+external_media/

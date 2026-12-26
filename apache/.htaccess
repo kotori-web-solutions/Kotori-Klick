@@ -1,0 +1,19 @@
+Options -Indexes
+DirectoryIndex index.php
+AddType font/ttf .ttf
+AddType audio/wav .wav
+RewriteEngine On
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+RewriteRule ^\.private(?:/|$) - [F,END]
+RewriteRule ^(?:admin|stage)\.html$ - [F,END]
+RewriteRule ^demo(?:/|$) index.php [END]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [END]
+
+<FilesMatch "^(?:\.htaccess|.*\.(?:php|json|txt|lock|tmp))$">
+  Require all denied
+</FilesMatch>
+<Files "index.php">
+  Require all granted
+</Files>

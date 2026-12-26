@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "images": [],
+  "music": {
+    "name": "FinalCountdown",
+    "id": "b7c16aad966504d4e24e1cd104ab6e86",
+    "file": "seed-b7c16aad966504d4e24e1cd104ab6e86.mp3",
+    "sha256": "b7c16aad966504d4e24e1cd104ab6e863657ebe1d0da03e4cdcc888dcb86d467",
+    "mime": "audio/mpeg"
+  }
+}

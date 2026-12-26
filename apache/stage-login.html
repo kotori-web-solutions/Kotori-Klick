@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kotori-Klick · Bühnenzugang</title>
+  <link rel="stylesheet" href="./typography.css?v=2.0.1">
+  <link rel="stylesheet" href="./stage-login.css?v=2.0.1">
+</head>
+<body>
+  <main class="access">
+    <div class="brand"><img src="./assets/kotori-klick.svg" alt="Kotori-Klick" width="56" height="56"><span>Kotori<span class="accent">·</span>Klick</span></div>
+    <h1>Bühnenansicht öffnen</h1>
+    <p>Bitte das Bühnenpasswort eingeben.</p>
+    <form action="./stage-login" method="post">
+      <input type="hidden" name="csrf" value="{{CSRF}}">
+      <label for="stagePassword">Passwort</label>
+      <input id="stagePassword" type="password" name="password" autocomplete="current-password" maxlength="200" required autofocus>
+      <p class="error" role="alert">{{ERROR}}</p>
+      <button type="submit">Bühnenansicht öffnen</button>
+    </form>
+  </main>
+</body>
+</html>

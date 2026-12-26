@@ -1,0 +1,17 @@
+* text=auto
+*.md text eol=lf
+*.mjs text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.php text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.svg text eol=lf
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.mp3 binary
+*.wav binary
+*.ttf binary
+# Preserve upstream license texts, including their original whitespace.
+LICENSE -whitespace
+public/assets/fonts/lato-OFL.txt -whitespace

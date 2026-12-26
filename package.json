@@ -1,0 +1,14 @@
+{
+  "name": "kotori-klick",
+  "version": "2.0.1",
+  "description": "A live picture-reveal quiz with separate stage and technician screens.",
+  "license": "CC-BY-NC-4.0",
+  "author": "kotori web solutions Maren Arnhold, Berlin 2026",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22" }
+}
